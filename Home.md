@@ -27,7 +27,7 @@ Please visit our wiki for furthur project info:
 
 ### [Team Page](https://github.com/Tal-C/Identification-of-Autism/wiki/Team)
 ### [Our Calendar](https://teamup.com/ks6a6784e73f227028)
-### Our TODO List()
+### [Our TODO List](https://trello.com/b/jYUABRA9/edoa-early-diagnosis-of-autism)
 ### Project Documents
 - [Project Idea]
 - [Project Inception]
