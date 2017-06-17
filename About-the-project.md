@@ -16,3 +16,5 @@
 ### The user can submit a request by simple uploading of short video and click a 'Submit' button
 ![request](https://preview.ibb.co/ejxuoQ/Screenshot_2017_02_12_12_58_17.png)
 
+### After first analysi, the user gets a report with data and can download it.
+![report](https://preview.ibb.co/dfckTQ/Data_Reports.png)
