@@ -16,10 +16,8 @@ responses to their enviroment, will be sent to the expert for follow treatment -
 
 
 
-## Please visit our [live application](https://demo.reactstarterkit.com/)
-- Alright, currently only a landing page...
-
-## [Issue Board](https://github.com/katiapr/YotzimLilmod/issues)
+## Landing Page...
+![landing_page](https://photos-4.dropbox.com/t/2/AAB1H1XjlmbHttJXEKzC4DhSpUq9IFEEzQV2Rrf1OQ4bQg/12/441855488/png/32x32/1/_/1/2/Screenshot%202017-02-12%2018.03.58.png/ENGG7PwEGJAnIAcoBw/hnRdIoQIdW4r7jozO97LT3XNN-SERVObA4yuvFp1-QI?size=1280x960&size_mode=3)
 
 Please visit our wiki for furthur project info: 
 
