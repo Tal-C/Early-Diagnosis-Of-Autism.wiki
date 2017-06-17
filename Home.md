@@ -21,9 +21,9 @@ responses to their enviroment, will be sent to the expert for follow treatment -
 
 ### [Our TODO List](https://trello.com/b/jYUABRA9/edoa-early-diagnosis-of-autism)
 ### Project Documents
-- [Project Idea]
-- [Project Inception]
-- [Software Requirements Specification]
+- [Project Idea](https://github.com/Tal-C/Identification-of-Autism/wiki/Idea)
+- [Project Inception](https://github.com/Tal-C/Identification-of-Autism/wiki/Inception)
+- [Software Requirements Specification](https://github.com/Tal-C/Identification-of-Autism/wiki/Software)
 - [project summary ]
 
 ### Iteration Pages
