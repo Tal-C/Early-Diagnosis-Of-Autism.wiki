@@ -17,7 +17,7 @@ responses to their enviroment, will be sent to the expert for follow treatment -
 
 
 ## Landing Page...
-![landing_page](https://ibb.co/cDZUNk)
+![landing_page](https://preview.ibb.co/hVwyF5/Screenshot_2017_02_12_18_03_58.png)
 
 ### [Our TODO List](https://trello.com/b/jYUABRA9/edoa-early-diagnosis-of-autism)
 ### Project Documents
