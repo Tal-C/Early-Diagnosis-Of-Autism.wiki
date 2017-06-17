@@ -22,7 +22,7 @@ responses to their enviroment, will be sent to the expert for follow treatment -
 ### [Our TODO List](https://trello.com/b/jYUABRA9/edoa-early-diagnosis-of-autism)
 ### Project Documents
 - [Project Idea](https://github.com/Tal-C/Early-Diagnosis-Of-Autism/wiki/About-the-project)
-- [Project Inception](https://github.com/Tal-C/Identification-of-Autism/wiki/Inception)
+- [Project Inception](https://github.com/Tal-C/Early-Diagnosis-Of-Autism/wiki/About-the-project)
 - [Software Requirements Specification](https://github.com/Tal-C/Identification-of-Autism/wiki/Software)
 - [project summary ]
 
