@@ -13,4 +13,6 @@
 ### After getting permitions and a login, the user enters the personal area with all relevant details.
 ![personal_area](https://preview.ibb.co/i6nYhk/Screenshot_2017_02_12_20_15_01.png)
 
+### The user can submit a request by simple uploading of short video and click a 'Submit' button
+![request](https://preview.ibb.co/ejxuoQ/Screenshot_2017_02_12_12_58_17.png)
 
