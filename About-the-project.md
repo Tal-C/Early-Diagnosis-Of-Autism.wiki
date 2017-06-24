@@ -18,3 +18,7 @@
 
 ### After first analysis, the user gets a report with data and can download it.
 ![report](https://preview.ibb.co/dfckTQ/Data_Reports.png)
+
+# Software Requirements Specification
+### Sequence diagram
+![Sequence diagram](https://preview.ibb.co/inVsF5/Sequence.jpg)
