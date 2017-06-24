@@ -19,7 +19,7 @@ responses to their enviroment, will be sent to the expert for follow treatment -
 ## Landing Page...
 ![landing_page](https://preview.ibb.co/cbtyhk/landing.png)
 
-##[Our Live Application](http://34.228.10.5/)
+## [Our Live Application](http://34.228.10.5/)
 
 ### [Our TODO List](https://trello.com/b/jYUABRA9/edoa-early-diagnosis-of-autism)
 ### Project Documents
