@@ -22,3 +22,6 @@
 # Software Requirements Specification
 ### Sequence diagram
 ![Sequence diagram](https://preview.ibb.co/inVsF5/Sequence.jpg)
+
+### UML
+![uml](https://preview.ibb.co/kyTnF5/Main.jpg)
