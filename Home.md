@@ -25,7 +25,7 @@ responses to their enviroment, will be sent to the expert for follow treatment -
 ### Project Documents
 - [Project Idea](https://github.com/Tal-C/Early-Diagnosis-Of-Autism/wiki/About-the-project)
 - [Project Inception](https://github.com/Tal-C/Early-Diagnosis-Of-Autism/wiki/About-the-project)
-- [Software Requirements Specification](https://github.com/Tal-C/Identification-of-Autism/wiki/Software)
+- [Software Requirements Specification](https://github.com/Tal-C/Early-Diagnosis-Of-Autism/wiki/About-the-project)
 - [project summary ]
 
 ### Iteration Pages
